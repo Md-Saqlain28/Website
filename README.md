@@ -9,3 +9,7 @@ A responsive three-page portfolio built with semantic HTML, CSS, and JavaScript.
 
 ## Deploy on Vercel
 Import the GitHub repository, choose **Other** as the framework preset, and leave the build command and output directory empty. The site is static and serves `index.html` from the repository root.
+
+## Live site
+
+https://mohammed-saqlain-resume.vercel.app/
