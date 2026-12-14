@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: northstar-registration-demo
+    runtime: docker
+    plan: free
+    region: singapore
+    rootDir: php-registration-app
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeployTrigger: commit

@@ -13,3 +13,7 @@ Import the GitHub repository, choose **Other** as the framework preset, and leav
 ## Live site
 
 https://mohammed-saqlain-resume.vercel.app/
+
+## Additional lab project
+
+The PHP registration-form assignment is in `php-registration-app/`. The root `render.yaml` defines its free Docker web service on Render. The form uses sample-only guidance and does not persist or email submitted data.
