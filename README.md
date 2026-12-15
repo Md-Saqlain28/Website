@@ -1,19 +1,22 @@
-# Resume and Bio-data Portfolio
+# Mohammed Saqlain | Portfolio
 
-A responsive three-page portfolio built with semantic HTML, CSS, and JavaScript. The profile has been personalized for Mohammed Saqlain. Review the sample project descriptions and skills in `resume.html` and replace them with your own details before submitting.
+A responsive portfolio presenting Mohammed Saqlain's education, academic project work, technical skills, and contact information.
 
 ## Pages
-- `index.html` — portfolio overview
-- `resume.html` — education, projects, involvement, skills, and contact; includes a print action
-- `biodata.html` — education, contact, and personal interests
 
-## Deploy on Vercel
-Import the GitHub repository, choose **Other** as the framework preset, and leave the build command and output directory empty. The site is static and serves `index.html` from the repository root.
+- `index.html` — profile overview and selected projects
+- `resume.html` — education, skills, project descriptions, and print-friendly resume
+- `biodata.html` — academic and personal profile
+
+## Built with
+
+Semantic HTML, CSS, and JavaScript. The site is static and can be hosted on Vercel or another static hosting provider.
 
 ## Live site
 
-https://mohammed-saqlain-resume.vercel.app/
+[mohammed-saqlain-resume.vercel.app](https://mohammed-saqlain-resume.vercel.app/)
 
-## Additional lab project
+## Project links
 
-The PHP registration-form assignment is in `php-registration-app/`. The root `render.yaml` defines its free Docker web service on Render. The form uses sample-only guidance and does not persist or email submitted data.
+- [Registration form repository](https://github.com/Md-Saqlain28/Registration_Form)
+- [CareerPilot team project](https://github.com/mobi2400/-MiniProject)
